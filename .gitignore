@@ -1,0 +1,28 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Python backend
+backend/.venv/
+backend/__pycache__/
+backend/*.py[cod]
+backend/.python-version
+backend/.env
+backend/.env.*
+
+# Node / Next frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env.local
+frontend/.env.*.local
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/pnpm-debug.log*
+
+# Build / cache
+coverage/
+.cache/
